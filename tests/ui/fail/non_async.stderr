@@ -1,0 +1,5 @@
+error: stream attribute may only be used on async functions
+ --> tests/ui/fail/non_async.rs:4:1
+  |
+4 | fn not_async(mut y: asynk_strim_attr::Yielder<u32>) {
+  | ^^

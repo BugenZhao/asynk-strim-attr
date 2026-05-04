@@ -1,0 +1,5 @@
+error: methods with self receivers are not supported in v1
+ --> tests/ui/fail/method.rs:7:21
+  |
+7 |     async fn method(&self, mut y: asynk_strim_attr::Yielder<u32>) {
+  |                     ^

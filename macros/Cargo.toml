@@ -1,0 +1,17 @@
+[package]
+name = "asynk-strim-attr-macro"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+description = "Proc macros for asynk-strim-attr"
+repository = "https://github.com/BugenZhao/asynk-strim-attr"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro-crate = "3.4.0"
+proc-macro2 = "1.0.103"
+quote = "1.0.42"
+syn = { version = "2.0.110", features = ["full", "visit-mut", "extra-traits"] }

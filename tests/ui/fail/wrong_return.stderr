@@ -1,0 +1,7 @@
+error: #[try_stream] functions must declare a Result-like return type
+ --> tests/ui/fail/wrong_return.rs:3:1
+  |
+3 | #[try_stream]
+  | ^^^^^^^^^^^^^
+  |
+  = note: this error originates in the attribute macro `try_stream` (in Nightly builds, run with -Z macro-backtrace for more info)

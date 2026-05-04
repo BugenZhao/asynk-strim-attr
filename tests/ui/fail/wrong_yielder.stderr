@@ -1,0 +1,5 @@
+error: #[stream] requires the last parameter to be Yielder<T>
+ --> tests/ui/fail/wrong_yielder.rs:4:41
+  |
+4 | async fn wrong(mut y: asynk_strim_attr::TryYielder<u32, ()>) {
+  |                                         ^^^^^^^^^^
