@@ -26,7 +26,6 @@ enum StreamKind {
 ///
 /// `pat` and `ty` preserve the user's closure parameter spelling. `item_ty` and
 /// `error_ty` drive the generated `Stream::Item` type.
-#[derive(Debug)]
 struct YielderInfo {
     pat: Pat,
     ty: Type,
@@ -522,7 +521,9 @@ mod tests {
     #[test]
     fn rejects_wrong_yielder_kind() {
         let ty: Type = syn::parse_quote!(TryYielder<u32, Error>);
-        let error = parse_yielder_type(&ty, &StreamKind::Stream).unwrap_err();
+        let Err(error) = parse_yielder_type(&ty, &StreamKind::Stream) else {
+            panic!("expected wrong yielder kind to fail");
+        };
         assert!(
             error
                 .to_string()
